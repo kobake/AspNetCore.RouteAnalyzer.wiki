@@ -1,4 +1,6 @@
 ## How to make NuGet package
+**After release build** 
+
 Launch the command below on command prompt.
 ```
 > MakePackage.bat
